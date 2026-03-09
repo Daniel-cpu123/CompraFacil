@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Requisición | compraFacil</title>
+<link rel="stylesheet" href="/css/usuarios.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="topbar">
+    <div>
+        <h2 id="title">Nueva Solicitud de Compra</h2>
+        <p class="subtitle">Crear o editar requisición</p>
+    </div>
+
+    <div class="topbar-actions">
+        <a class="btn" href="/requisiciones.html">Volver</a>
+        <button id="logoutBtn" class="btn btn-danger">Cerrar sesión</button>
+    </div>
+</div>
+
+<section class="card">
+<div class="card-body">
+
+<form id="reqForm" class="form">
+
+<div class="grid2">
+
+<div>
+    <label>Motivo</label>
+    <input id="motivo" class="input" required placeholder="Motivo de la solicitud">
+</div>
+
+<div>
+    <label>Estado</label>
+    <select id="estado" class="input">
+        <option value="borrador">Borrador</option>
+        <option value="enviada">Enviada</option>
+        <option value="aprobada">Aprobada</option>
+        <option value="rechazada">Rechazada</option>
+    </select>
+</div>
+
+<div>
+    <label>Fecha</label>
+    <input id="fecha" type="date" class="input">
+</div>
+
+</div>
+
+<hr>
+
+<button type="submit" class="btn btn-primary">Guardar</button>
+<p id="msg" class="status"></p>
+
+</form>
+
+</div>
+</section>
+
+</div>
+
+<script src="/js/requisiciones-form.js"></script>
+
+</body>
+</html>

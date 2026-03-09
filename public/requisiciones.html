@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Requisiciones | compraFacil</title>
+<link rel="stylesheet" href="/css/usuarios.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="topbar">
+    <div>
+        <h2 id="title">Solicitudes de Compra</h2>
+        <p class="subtitle">Listado de requisiciones</p>
+    </div>
+
+    <div class="topbar-actions">
+        <a class="btn" href="/dashboard.html">Volver</a>
+        <a class="btn btn-primary" href="/requisiciones-form.html">Nueva requisición</a>
+        <button id="logoutBtn" class="btn btn-danger">Cerrar sesión</button>
+    </div>
+</div>
+
+<section class="card">
+<div class="card-body">
+
+<div class="toolbar">
+    <input id="search" placeholder="Buscar..." class="input">
+    <button id="refreshBtn" class="btn">Refrescar</button>
+    <p id="status" class="status"></p>
+</div>
+
+<table id="reqTable" class="table">
+    <thead>
+        <tr>
+            <th>ID Solicitud</th>
+            <th>Folio</th>
+            <th>Fecha</th>
+            <th>Usuario</th>
+            <th>Departamento</th>
+            <th>Motivo</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+</div>
+</section>
+
+</div>
+
+<script src="/js/requisiciones.js"></script>
+
+</body>
+</html>

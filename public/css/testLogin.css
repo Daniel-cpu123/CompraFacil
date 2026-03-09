@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+}
+
+button {
+    margin-top: 16px;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+pre {
+    background: #f4f4f4;
+    padding: 12px;
+    overflow: auto;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.row > * {
+    flex: 1;
+}

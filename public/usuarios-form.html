@@ -1,0 +1,84 @@
+```html
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formulario Usuario | compraFacil</title>
+<link rel="stylesheet" href="/css/usuarios.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="topbar">
+    <div>
+        <h2 id="title">Nuevo Usuario</h2>
+        <p class="subtitle">Registrar o editar usuario</p>
+    </div>
+
+    <div class="topbar-actions">
+        <a class="btn" href="/usuarios.html">Volver</a>
+        <button id="logoutBtn" class="btn btn-danger">Cerrar sesión</button>
+    </div>
+</div>
+
+
+<section class="card">
+<div class="card-body">
+
+<form id="userForm" class="form">
+
+<div class="grid2">
+
+<div>
+<label>Usuario</label>
+<input type="text" id="nombre" class="input" required>
+</div>
+
+<div>
+<label>Correo</label>
+<input type="email" id="correo" class="input" required>
+</div>
+
+<div>
+<label>Rol</label>
+<select id="rol_id" class="input"></select>
+</div>
+
+<div>
+<label>Departamento</label>
+<select id="id_departamento" class="input"></select>
+</div>
+
+<div>
+<label>Contraseña</label>
+<input type="password" id="contrasena" class="input" placeholder="Dejar en blanco al editar">
+</div>
+
+<div>
+<label>Estado</label>
+<select id="id_estado" class="input"></select>
+</div>
+
+</div>
+
+<button type="submit" class="btn btn-primary">
+Guardar
+</button>
+
+<p id="msg" class="status"></p>
+
+</form>
+
+</div>
+</section>
+
+</div>
+
+<script src="/js/usuarios-form.js"></script>
+
+</body>
+</html>
+```

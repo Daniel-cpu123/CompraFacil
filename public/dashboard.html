@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Compra Fácil</title>
+    <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+
+    <div class="topbar">
+        <h2>Panel principal</h2>
+        <button id="logout" class="danger" type="button">Cerrar sesión</button>
+    </div>
+
+    <div class="card">
+        <p class="msg" id="status">Cargando usuario...</p>
+        <div class="grid">
+            <a class="tile tile--users" href="/usuarios.html">Usuarios</a>
+            <a class="tile tile--products" href="/productos.html">Productos</a>
+            <a id="requisicionesTile" class="tile tile--requisiciones" href="/requisiciones.html">Requisiciones <span class="badge" id="reqCount"></span></a>
+        </div>
+    </div>
+
+    <script src="/js/dashboard.js"></script>
+</body>
+</html>

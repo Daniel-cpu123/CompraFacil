@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Producto | compraFacil</title>
+<link rel="stylesheet" href="/css/usuarios.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="topbar">
+    <div>
+        <h2 id="title">Nuevo Producto</h2>
+        <p class="subtitle">Crear o editar producto</p>
+    </div>
+
+    <div class="topbar-actions">
+        <a class="btn" href="/productos.html">Volver</a>
+        <button id="logoutBtn" class="btn btn-danger">Cerrar sesión</button>
+    </div>
+</div>
+
+<section class="card">
+<div class="card-body">
+
+<form id="productForm" class="form">
+
+<div>
+    <label>Nombre</label>
+    <input id="nombre" class="input" required>
+</div>
+
+<div>
+    <label>Descripcion</label>
+    <div id="descripcionWrapper">
+        <textarea id="descripcion" class="input"></textarea>
+    </div>
+</div>
+
+<div>
+    <div id="precioWrapper">
+        <label>Precio referencia</label>
+        <input id="precio_referencia" type="number" step="0.01" class="input">
+    </div>
+</div>
+
+<div>
+    <label>ID Categoria</label>
+    <input id="id_categoria" type="number" class="input">
+</div>
+
+<div>
+    <label>ID Unidad</label>
+    <input id="id_unidad" type="number" class="input">
+</div>
+
+<button type="submit" class="btn btn-primary">Guardar</button>
+<p id="msg" class="status"></p>
+
+</form>
+
+<hr>
+
+
+</div>
+</section>
+
+</div>
+
+<script src="/js/productos-form.js"></script>
+
+</body>
+</html>

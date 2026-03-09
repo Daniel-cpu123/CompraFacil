@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuarios CompraFacil</title>
+    <link rel="stylesheet" href="/css/usuarios.css">
+</head>
+<body>
+    <div class ="container">
+        <div class="topbar">
+            <div>
+                <h2>Usuarios</h2>
+                <p class="msg" id="statusHeader">Listado de usuarios registros</p>
+            </div>
+
+            <div  class="topbar-actions">
+                <a class="btn" href="/dashboard.html">Volver</a>
+                <a class="btn btn--primary" href="/usuarios-form.html">Nuevo Usuario</a>
+                <button id="logoutBtn" class="btn btn-danger" type="button">Cerrar sesión</button>
+            </div>
+        </div>
+
+        <section class="card">
+            <div class="card-body">
+                <div class="toolbar">
+                    <input id="search" class="input" type="text" placeholder="Buscar por usuario, rol o departamento..." />
+                    <button id="refreshBtn" class="btn" >Actualizar</button>
+                </div>
+
+                <p id="status" class="status">Cargando...</p>
+
+                <div class="table-wrap">
+                    <table class="table" id="usersTable">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Usuario</th>
+                                <th>Rol</th>
+                                <th>Departamento</th>
+                                <th style="width: 260px;">Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    <script src="/js/usuarios.js"></script>
+</body>
+</html>
